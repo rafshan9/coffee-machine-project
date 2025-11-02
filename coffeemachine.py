@@ -37,10 +37,7 @@ resources["money"] = 0
 # --- HELPER FUNCTIONS ---
 
 def check_resources(drink_ingredients):
-    """
-    Checks if there are enough resources to make the drink.
-    Returns True if resources are sufficient, False otherwise.
-    """
+    
     for item in drink_ingredients:
         if drink_ingredients[item] > resources[item]:
             print(f"Sorry, there is not enough {item}.")
